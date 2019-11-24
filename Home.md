@@ -24,3 +24,17 @@ from bottom of the cell
 • Well-constructed, easy-to-follow, commented code (especially
 comment hacks or workarounds made in the interest of expediency (i.e. // given more time I would prefer to wrap this in a blah blah blah pattern blah blah)).
 • Proper separation of concerns, best-practice coding patterns (MVVM or VIPER or RIBs)
+
+Result:
+
+Demo Video:
+https://drive.google.com/file/d/1okOM_JX9dpeeFkSys7Pd78BXw_xjTwgq/view?usp=sharing
+[Demo Video](https://drive.google.com/file/d/1okOM_JX9dpeeFkSys7Pd78BXw_xjTwgq/view?usp=sharing)
+
+First Image:
+https://drive.google.com/file/d/1mu6sVyOmOI0rE0icTrrPpaGwkkNPCHJ6/view?usp=sharing
+![](https://drive.google.com/file/d/1mu6sVyOmOI0rE0icTrrPpaGwkkNPCHJ6/view?usp=sharing)
+
+Second Image
+https://drive.google.com/file/d/14X_OpifyCAlYCkGhbspxNChbv40DNPuF/view?usp=sharing
+![](https://drive.google.com/file/d/14X_OpifyCAlYCkGhbspxNChbv40DNPuF/view?usp=sharing)
